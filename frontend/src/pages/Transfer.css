@@ -1,0 +1,87 @@
+.transfer-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.page-header {
+  background: #1a1a2e;
+  color: #fff;
+  padding: 1rem 2rem;
+}
+
+.page-header a {
+  color: #fff;
+  opacity: 0.9;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.page-header a:hover {
+  text-decoration: underline;
+}
+
+.page-header h1 {
+  margin: 0.5rem 0 0 0;
+  font-size: 1.5rem;
+}
+
+.transfer-card {
+  max-width: 420px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.transfer-card .error {
+  background: #fee;
+  color: #c00;
+  padding: 0.5rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.transfer-card .success {
+  background: #efe;
+  color: #060;
+  padding: 0.5rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.transfer-card label {
+  display: block;
+  margin: 1rem 0 0.25rem 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.transfer-card input,
+.transfer-card select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.transfer-card button {
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.75rem;
+  background: #0f3460;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.transfer-card button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
